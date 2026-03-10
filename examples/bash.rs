@@ -20,7 +20,7 @@ fn main() {
         .unwrap();
 
     // Set up the command to launch Bash.
-    let cmd = CommandBuilder::new("bash");
+    let cmd = CommandBuilder::new("zsh");
     let mut child = pair.slave.spawn_command(cmd).unwrap();
 
     drop(pair.slave);

@@ -1,5 +1,32 @@
-from .portable_pty import *
 
-__doc__ = portable_pty.__doc__
-if hasattr(portable_pty, "__all__"):
-    __all__ = portable_pty.__all__
+
+
+from .portable_pty import (
+    PtySize,
+    CommandBuilder,
+    ExitStatus,
+    Child,
+    PtyReader,
+    PtyWriter,
+    MasterPty,
+    SlavePty,
+    PtyPair,
+    PtySystem,
+    native_pty_system_fn,
+    __doc__ as module_doc,
+)
+
+__doc__ = module_doc
+__all__ = [
+    "PtySize",
+    "CommandBuilder",
+    "ExitStatus",
+    "Child",
+    "PtyReader",
+    "PtyWriter",
+    "MasterPty",
+    "SlavePty",
+    "PtyPair",
+    "PtySystem",
+    "native_pty_system_fn",
+]
