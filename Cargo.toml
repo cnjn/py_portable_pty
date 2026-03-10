@@ -1,0 +1,19 @@
+[package]
+name = "py_portable_pty"
+version = "0.1.0"
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "py_portable_pty"
+crate-type = ["cdylib"]
+
+[dependencies]
+portable-pty = "0.9.0"
+pyo3 = "0.27.0"
+
+
+[dev-dependencies]
+smol = "2.0"
+futures = "0.3"
+anyhow = "1.0"
